@@ -31,7 +31,7 @@ h2 { font-size: clamp(30px, 4.4vw, 46px); }
 h3 { font-size: 24px; margin-bottom: .25em; }
 
 /* the wallpaper of Level 0 */
-.wall { color: var(--ink); background: var(--paper) url("img/wall.png") repeat; background-size: 256px; image-rendering: pixelated; }
+.wall { color: var(--ink); background: var(--paper) url("img/wall.jpg") repeat; background-size: 640px; }
 .wall a { color: #5a1109; }
 .two { display: grid; grid-template-columns: 1.1fr 1fr; gap: 44px; align-items: center; }
 .two img { border: 10px solid #14110a; }
